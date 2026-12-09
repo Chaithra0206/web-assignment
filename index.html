@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Technology Assignments — Chaithra S</title>
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+
+    :root {
+      --bg: #f6f1ea;
+      --surface: #fffdf9;
+      --surface-alt: #efe7dc;
+      --espresso: #3b271c;
+      --text: #2a1d15;
+      --muted: #6e5a4c;
+      --border: #dfd1c0;
+      --primary: #6f4528;
+      --primary-hover: #53311a;
+      --accent: #b0845c;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      padding: 2.5rem 1.25rem;
+    }
+
+    .wrap {
+      max-width: 1020px;
+      width: 100%;
+      margin: auto;
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    .hero-banner {
+      background: linear-gradient(145deg, var(--espresso) 0%, #2a1b12 100%);
+      color: #f7efe6;
+      border-radius: 22px;
+      padding: 2.5rem 2.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1.5rem;
+      box-shadow: 0 18px 40px rgba(59, 39, 28, 0.14);
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 0.28rem 0.85rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      color: #e6c9aa;
+      font-weight: 700;
+      font-size: 0.78rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+
+    h1, h2 {
+      font-family: "Playfair Display", Georgia, serif;
+    }
+
+    .hero-banner h1 {
+      font-size: clamp(1.9rem, 3.6vw, 2.7rem);
+      line-height: 1.15;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero-banner p {
+      color: #d2c1b0;
+      font-size: 0.98rem;
+      max-width: 52ch;
+    }
+
+    .author-pill {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 14px;
+      padding: 0.9rem 1.2rem;
+      font-size: 0.86rem;
+      color: #d2c1b0;
+    }
+
+    .author-pill strong {
+      display: block;
+      color: #f7efe6;
+      font-size: 1rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 1.35rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 1.9rem;
+      box-shadow: 0 10px 28px rgba(59, 39, 28, 0.06);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.35rem;
+      transition: border-color 0.2s ease;
+    }
+
+    .card:hover {
+      border-color: var(--accent);
+    }
+
+    .card .card-tag {
+      display: inline-block;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      background: rgba(111, 69, 40, 0.1);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.65rem;
+    }
+
+    .card h2 {
+      font-size: 1.45rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      line-height: 1.65;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.66rem 1.25rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fffdf9;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface-alt);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+      padding-top: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero-banner">
+      <div>
+        <span class="tag">Web Technology Lab</span>
+        <h1>Programming Assignments</h1>
+        <p>Multi-page portfolio, structured resume &amp; bio-data, and a PHP-backed online registration application.</p>
+      </div>
+      <div class="author-pill">
+        <strong>Chaithra S</strong>
+        Canara Engineering College
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <div>
+          <span class="card-tag">Assignment 1 &middot; 5 Marks</span>
+          <h2>Resume &amp; Bio-data Website</h2>
+          <p>
+            Sidebar + Bento Grid multi-page site with Home, Resume, and Bio-data pages built with semantic HTML5,
+            brown &amp; cream CSS3 theming (Cream / Espresso modes + Print view), and jQuery interactivity.
+          </p>
+        </div>
+        <div class="links">
+          <a href="assignment-1/index.html" class="btn btn-primary">Open Overview</a>
+          <a href="assignment-1/resume.html" class="btn btn-outline">Resume</a>
+          <a href="assignment-1/biodata.html" class="btn btn-outline">Bio-data</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <div>
+          <span class="card-tag">Assignment 2 &middot; 5 Marks</span>
+          <h2>Online Registration Form (PHP)</h2>
+          <p>
+            Split-screen online application portal featuring live section progress, pill-chip controls, jQuery validation,
+            and PHP server-side rendering of a formatted confirmation slip on submission.
+          </p>
+        </div>
+        <div class="links">
+          <a href="assignment-2/index.php" class="btn btn-primary">Open Registration Form</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Chaithra S &middot; HTML5, CSS3, JavaScript, jQuery &amp; PHP</p>
+    </footer>
+  </div>
+</body>
+</html>

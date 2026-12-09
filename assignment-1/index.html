@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chaithra S — Portfolio, Resume &amp; Bio-data</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <a class="brand" href="index.html">
+          <span class="brand-badge">CS</span>
+          <span class="brand-info">
+            <strong>Chaithra S</strong>
+            <span>CSE Undergraduate</span>
+          </span>
+        </a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle menu">Menu</button>
+      </div>
+
+      <div class="sidebar-nav" id="sidebarNav">
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" class="active"><span>Overview</span><span>&rarr;</span></a></li>
+            <li><a href="resume.html"><span>Resume</span><span>&rarr;</span></a></li>
+            <li><a href="biodata.html"><span>Bio-data</span><span>&rarr;</span></a></li>
+            <li><a href="../index.html"><span>Assignment Portal</span><span>&nearr;</span></a></li>
+          </ul>
+        </nav>
+
+        <div class="sidebar-meta">
+          <div><span>Institution:</span> <strong>Canara Engineering College</strong></div>
+          <div><span>Location:</span> <strong>Mangaluru, KA</strong></div>
+          <div><span>Status:</span> <strong>Open to Internships</strong></div>
+        </div>
+
+        <div class="sidebar-actions">
+          <button type="button" class="sidebar-btn" id="themeToggle">Espresso Mode</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="content-area">
+      <section class="bento-grid" aria-label="Portfolio Bento Overview">
+        <article class="bento-card bento-hero">
+          <div>
+            <span class="eyebrow">Web Technology &middot; Assignment 1</span>
+            <h1>Crafted Web Portfolio of <span>Chaithra S</span></h1>
+            <p>
+              Computer Science &amp; Engineering undergraduate passionate about clean interfaces,
+              semantic web architecture, and full-stack development. Navigate between my interactive
+              Resume and structured Bio-data using the cards or sidebar.
+            </p>
+          </div>
+          <div class="cta-row">
+            <a href="resume.html" class="btn btn-primary">Explore Resume</a>
+            <a href="biodata.html" class="btn btn-outline">View Bio-data</a>
+            <button type="button" class="btn btn-outline" id="copyEmailBtn" data-email="chaithras@canaraengineering.in">Copy Email</button>
+          </div>
+        </article>
+
+        <aside class="bento-card bento-profile" aria-label="Quick Profile">
+          <div>
+            <div class="monogram-box" aria-hidden="true">CS</div>
+            <h2 style="font-size: 1.45rem;">Chaithra S</h2>
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.2rem;">B.E. Computer Science &amp; Engineering</p>
+          </div>
+          <div class="stat-list">
+            <div class="stat-row"><span>University</span><strong>VTU, Belagavi</strong></div>
+            <div class="stat-row"><span>Batch</span><strong>2023 &ndash; 2027</strong></div>
+            <div class="stat-row"><span>Email</span><strong>chaithras@...</strong></div>
+          </div>
+        </aside>
+
+        <article class="bento-card bento-half">
+          <span class="eyebrow">Page 02</span>
+          <h2 style="font-size: 1.45rem; margin-top: 0.65rem;">Interactive Resume</h2>
+          <p style="color: var(--text-muted); font-size: 0.94rem; margin-top: 0.45rem;">
+            Features an education timeline, jQuery skill-category filters, animated proficiency meters,
+            collapsible project details, and a clean print/PDF view.
+          </p>
+          <a href="resume.html" class="card-link">Open Resume &rarr;</a>
+        </article>
+
+        <article class="bento-card bento-half">
+          <span class="eyebrow">Page 03</span>
+          <h2 style="font-size: 1.45rem; margin-top: 0.65rem;">Structured Bio-data</h2>
+          <p style="color: var(--text-muted); font-size: 0.94rem; margin-top: 0.45rem;">
+            Presents personal particulars in a card-grid definition list, academic qualifications table,
+            hobbies &amp; languages, and formal declaration.
+          </p>
+          <a href="biodata.html" class="card-link">Open Bio-data &rarr;</a>
+        </article>
+
+        <article class="bento-card bento-wide">
+          <span class="eyebrow">Core Stack</span>
+          <h2 style="font-size: 1.35rem; margin-top: 0.65rem;">Technologies Used</h2>
+          <div class="chip-cloud">
+            <span class="chip">HTML5 Semantic Elements</span>
+            <span class="chip">CSS3 Bento &amp; Sidebar Grid</span>
+            <span class="chip">jQuery 3.7 Interactions</span>
+            <span class="chip">JavaScript ES6</span>
+            <span class="chip">Print Media Stylesheet</span>
+          </div>
+        </article>
+
+        <article class="bento-card bento-third">
+          <span class="eyebrow">Next</span>
+          <h2 style="font-size: 1.35rem; margin-top: 0.65rem;">Assignment 2</h2>
+          <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.4rem;">
+            Check out the PHP Online Registration &amp; Application Form.
+          </p>
+          <a href="../assignment-2/index.php" class="card-link">Open Form &rarr;</a>
+        </article>
+      </section>
+
+      <footer class="site-footer">
+        <p>&copy; <span id="currentYear"></span> Chaithra S &middot; Web Technology Assignment 1</p>
+      </footer>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
